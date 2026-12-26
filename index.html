@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Ziqi Xiao — Computational Forensics &amp; Deterministic Verification</title>
+  <meta name="description" content="Ziqi Xiao — Computational Forensics, Deterministic Verification, and AI Systems Security. Open-source engines, upstream systems patches, and technical specifications.">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./theme.js" defer></script>
+</head>
+<body>
+  <main class="canvas">
+    <header class="masthead">
+      <div class="masthead-top">
+        <div>
+          <h1 class="name">Ziqi Xiao</h1>
+          <p class="triad">Computational Forensics &middot; Deterministic Verification &middot; AI Systems Security</p>
+          <p class="meta">Founder, MatrixStone Labs &middot; Beijing &middot; B.S. in Computer Science, BIT</p>
+        </div>
+        <nav class="nav" aria-label="Primary links">
+          <a href="https://github.com/Ziqi">GitHub</a>
+          <a href="https://orcid.org/0009-0009-8338-0363">ORCID</a>
+          <a href="./cv.pdf">CV</a>
+          <a href="mailto:xiaoziqi@gmail.com">Email</a>
+          <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle color theme">Light</button>
+        </nav>
+      </div>
+    </header>
+
+    <section class="row-section" aria-labelledby="sec-approach">
+      <div class="rail">
+        <h2 id="sec-approach" class="sec-label">01 / Approach</h2>
+      </div>
+      <div class="content">
+        <p class="lead">
+          Technical founder and hands-on systems engineer with 12+ years founding and architecting cross-border financial clearing and high-reliability verification infrastructure.
+        </p>
+        <p class="body-copy">
+          Building zero-dependency Go, Rust, and Python verification engines for AI-native workflows &mdash; anchoring probabilistic model extractions and untrusted digital artifacts to raw byte provenance (<code>"rb"</code>), 50-digit closed-interval arithmetic, hardware Roofline limits, and cryptographic sealing (<code>Ed25519</code> / <code>RFC 3161</code>).
+        </p>
+      </div>
+    </section>
+
+    <section class="row-section" aria-labelledby="sec-systems">
+      <div class="rail">
+        <h2 id="sec-systems" class="sec-label">02 / Systems</h2>
+      </div>
+      <div class="content list">
+        <article class="entry">
+          <div class="entry-main">
+            <h3 class="entry-title"><a href="https://github.com/Ziqi/truthlens-openaudit">TruthLens OpenAudit</a></h3>
+            <p class="entry-desc">50-digit <code>Decimal</code> closed-interval &amp; lattice verifier for published scientific and clinical source data (<code>0 deps</code> &middot; 19-tool read-only MCP).</p>
+          </div>
+          <div class="entry-proof">
+            <a href="https://ziqi.github.io/truthlens-openaudit/">10,613 Observatory</a>
+            <span>9 PubPeer</span>
+            <a href="https://pypi.org/project/truthlens-openaudit/">PyPI</a>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-main">
+            <h3 class="entry-title"><a href="https://github.com/Ziqi/openaudit-local">OpenAudit-Local</a></h3>
+            <p class="entry-desc">Air-gapped CLI pairing <code>2 &times; 71 MB</code> Apple Silicon MLX LoRA slot extractors with <code>truthlens-openaudit</code> as the deterministic referee.</p>
+          </div>
+          <div class="entry-proof">
+            <span>PUBLIC-REPRO-30</span>
+            <a href="https://doi.org/10.5281/zenodo.25324274">DOI</a>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-main">
+            <h3 class="entry-title"><a href="https://github.com/Ziqi/starshield-forensics">StarShield Forensics</a></h3>
+            <p class="entry-desc">Read-only offline DFIR engine &amp; 11-tool MCP: Velociraptor ZIP reconciliation, LevelDB tombstone carving, PDF <code>/ObjStm</code> diffs &amp; <code>RFC 3161</code> sealing.</p>
+          </div>
+          <div class="entry-proof">
+            <a href="https://ziqi.github.io/starshield/">Portal</a>
+            <a href="https://pypi.org/project/starshield-forensics/">PyPI</a>
+            <a href="https://thisweekin4n6.com/2026/11/29/week-48-2026/">4n6 W48</a>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-main">
+            <h3 class="entry-title"><a href="https://github.com/Ziqi/diffquorum">DiffQuorum</a></h3>
+            <p class="entry-desc">Hash-blinded diff review (<code>SHA-256</code>), physically isolated holdout vaults &amp; Rogan&ndash;Gladen statistical evaluator calibration (<code>0 deps</code>).</p>
+          </div>
+          <div class="entry-proof">
+            <a href="https://github.com/Ziqi/homebrew-tap">Homebrew</a>
+            <a href="https://www.bestpractices.dev/projects/16755">OpenSSF Silver</a>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-main">
+            <h3 class="entry-title"><a href="https://github.com/Ziqi/starhub-kit">StarHub Kit</a></h3>
+            <p class="entry-desc">Declarative AI-sandbox &amp; mesh firewall compiler targeting <code>nftables</code>, <code>macOS pf</code>, <code>Tailscale ACL</code> &amp; <code>Sing-box</code> from one JSON topology.</p>
+          </div>
+          <div class="entry-proof">
+            <a href="https://github.com/Ziqi/homebrew-tap">Homebrew</a>
+            <span>Nix</span>
+            <span>SLSA L3</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="row-section" aria-labelledby="sec-upstream">
+      <div class="rail">
+        <h2 id="sec-upstream" class="sec-label">03 / Upstream</h2>
+      </div>
+      <div class="content list">
+        <article class="entry">
+          <div class="entry-main">
+            <h3 class="entry-title"><a href="https://github.com/Velocidex/velociraptor">Velocidex / velociraptor</a> &amp; <a href="https://github.com/Velocidex/go-leveldb">go-leveldb</a></h3>
+            <p class="entry-desc">Pure-Go Chromium/Electron LevelDB state-recovery engine, native <code>leveldb()</code> VQL plugin, and live WAL refresh + <code>Chrome.LocalStorage</code>.</p>
+          </div>
+          <div class="entry-proof">
+            <a href="https://github.com/Velocidex/go-leveldb/pull/1">go-leveldb#1</a>
+            <a href="https://github.com/Velocidex/velociraptor/pull/5257">#5257</a>
+            <a href="https://github.com/Velocidex/velociraptor/pull/5282">v0.77.6</a>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-main">
+            <h3 class="entry-title"><a href="https://github.com/moov-io/ach">moov-io / ach</a></h3>
+            <p class="entry-desc">Guarded <code>nil</code>-<code>Addenda02</code> dereference panic in <code>BatchMTE.InvalidEntries</code> across NACHA financial clearing reader and validation paths.</p>
+          </div>
+          <div class="entry-proof">
+            <span>Go</span>
+            <a href="https://github.com/moov-io/ach/pull/2119">#2119</a>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-main">
+            <h3 class="entry-title"><a href="https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative">OWASP GenAI Security</a></h3>
+            <p class="entry-desc">Bilingual indirect prompt-injection benchmark test suite for financial document triage workflows.</p>
+          </div>
+          <div class="entry-proof">
+            <a href="https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative/pull/119">#119</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="row-section" aria-labelledby="sec-research">
+      <div class="rail">
+        <h2 id="sec-research" class="sec-label">04 / Research</h2>
+      </div>
+      <div class="content list">
+        <article class="entry">
+          <div class="entry-main">
+            <h3 class="entry-title"><a href="https://doi.org/10.5281/zenodo.25324274">Local Extraction, Deterministic Verdicts</a></h3>
+            <p class="entry-desc">Pairing lightweight Apple Silicon MLX LoRA slot extractors with exact 50-digit interval arithmetic for offline scientific table verification.</p>
+          </div>
+          <div class="entry-proof">
+            <span>Preprint</span>
+            <a href="https://doi.org/10.5281/zenodo.25324274">10.5281/zenodo.25324274</a>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-main">
+            <h3 class="entry-title"><a href="https://doi.org/10.5281/zenodo.24943547">TruthLens OpenAudit Technical Note</a></h3>
+            <p class="entry-desc">Zero-dependency 50-digit closed-interval &amp; lattice verification across 10,613 public clinical and biomedical records.</p>
+          </div>
+          <div class="entry-proof">
+            <span>Zenodo</span>
+            <a href="https://doi.org/10.5281/zenodo.24943547">10.5281/zenodo.24943547</a>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-main">
+            <h3 class="entry-title"><a href="https://doi.org/10.5281/zenodo.24145804">StarShield Forensics &amp; LevelDB State Carving</a></h3>
+            <p class="entry-desc">Read-only binary container inspection, WAL/SSTable tombstone recovery, and RFC 3161 evidentiary sealing archival artifacts.</p>
+          </div>
+          <div class="entry-proof">
+            <span>Zenodo</span>
+            <a href="https://doi.org/10.5281/zenodo.24145804">10.5281/zenodo.24145804</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="colophon">
+      <div class="rail">
+        <span class="sec-label">Baseline</span>
+      </div>
+      <div class="colophon-body">
+        <span>6&times; Linux Foundation OpenSSF Best Practices Silver &middot; SLSA Build Level 3 &middot; PyPI PEP 740</span>
+        <span>3rd Place, Phantom Go &mdash; CAAI 2010 &middot; <a href="https://x.com/sinoziqi">@sinoziqi</a> &middot; <a href="https://bsky.app/profile/sinoziqi.bsky.social">Bluesky</a></span>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
