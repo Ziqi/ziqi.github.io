@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="dark" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Ziqi Xiao — Computational Forensics &amp; Deterministic Verification</title>
-  <meta name="description" content="Ziqi Xiao — Computational Forensics, Deterministic Verification, and AI Systems Security. Open-source engines, upstream systems patches, and technical specifications.">
+  <meta name="description" content="Ziqi Xiao (肖子琦) — Computational Forensics, Deterministic Verification, and AI Systems Security. Open-source engines, upstream systems patches, and technical specifications.">
   <link rel="stylesheet" href="./style.css">
   <script src="./theme.js" defer></script>
 </head>
@@ -14,15 +14,17 @@
     <header class="masthead">
       <div class="masthead-top">
         <div>
-          <h1 class="name">Ziqi Xiao</h1>
-          <p class="triad">Computational Forensics &middot; Deterministic Verification &middot; AI Systems Security</p>
-          <p class="meta">Founder, MatrixStone Labs &middot; Beijing &middot; B.S. in Computer Science, BIT</p>
+          <h1 class="name"><span class="en">Ziqi Xiao</span><span class="zh">肖子琦 &middot; Ziqi Xiao</span></h1>
+          <p class="triad"><span class="en">Computational Forensics &middot; Deterministic Verification &middot; AI Systems Security</span><span class="zh">计算取证 &middot; 确定性核验 &middot; AI 系统安全</span></p>
+          <p class="meta"><span class="en">Founder, MatrixStone Labs &middot; Beijing &middot; B.S. in Computer Science, BIT</span><span class="zh">MatrixStone Labs（矩石智能）创始人 &middot; 北京 &middot; 北京理工大学计算机学士</span></p>
         </div>
         <nav class="nav" aria-label="Primary links">
           <a href="https://github.com/Ziqi">GitHub</a>
           <a href="https://orcid.org/0009-0009-8338-0363">ORCID</a>
-          <a href="./cv.pdf">CV</a>
+          <a class="en" href="./cv.pdf">CV</a>
+          <a class="zh" href="./cv-zh.pdf">简历</a>
           <a href="mailto:xiaoziqi@gmail.com">Email</a>
+          <button type="button" id="lang-toggle" class="theme-btn" aria-label="Switch language">中文</button>
           <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle color theme">Light</button>
         </nav>
       </div>
@@ -30,27 +32,34 @@
 
     <section class="row-section" aria-labelledby="sec-approach">
       <div class="rail">
-        <h2 id="sec-approach" class="sec-label">01 / Approach</h2>
+        <h2 id="sec-approach" class="sec-label"><span class="en">01 / Approach</span><span class="zh">01 / 工程方法</span></h2>
       </div>
       <div class="content">
-        <p class="lead">
+        <p class="lead en">
           Technical founder and hands-on systems engineer with 12+ years founding and architecting cross-border financial clearing and high-reliability verification infrastructure.
         </p>
-        <p class="body-copy">
+        <p class="body-copy en">
           Building zero-dependency Go, Rust, and Python verification engines for AI-native workflows &mdash; anchoring probabilistic model extractions and untrusted digital artifacts to raw byte provenance (<code>"rb"</code>), 50-digit closed-interval arithmetic, hardware Roofline limits, and cryptographic sealing (<code>Ed25519</code> / <code>RFC 3161</code>).
+        </p>
+        <p class="lead zh">
+          技术创始人兼一线系统构建者，拥有 12+ 年跨境金融清结算与高可靠核验基础设施连续创业及核心架构经验。
+        </p>
+        <p class="body-copy zh">
+          面向 AI 原生工作流构建零外部依赖的 <code>Go</code>、<code>Rust</code> 与 <code>Python</code> 确定性核验引擎 &mdash;&mdash; 以原始字节溯源（<code>"rb"</code>）、50 位十进制闭区间算术、硬件物理带宽边界与密码学证据封签（<code>Ed25519</code> / <code>RFC 3161</code>）约束概率模型抽取误差与静默数据漂移。
         </p>
       </div>
     </section>
 
     <section class="row-section" aria-labelledby="sec-systems">
       <div class="rail">
-        <h2 id="sec-systems" class="sec-label">02 / Systems</h2>
+        <h2 id="sec-systems" class="sec-label"><span class="en">02 / Systems</span><span class="zh">02 / 开源系统</span></h2>
       </div>
       <div class="content list">
         <article class="entry">
           <div class="entry-main">
             <h3 class="entry-title"><a href="https://github.com/Ziqi/truthlens-openaudit">TruthLens OpenAudit</a></h3>
-            <p class="entry-desc">50-digit <code>Decimal</code> closed-interval &amp; lattice verifier for published scientific and clinical source data (<code>0 deps</code> &middot; 19-tool read-only MCP).</p>
+            <p class="entry-desc en">50-digit <code>Decimal</code> closed-interval &amp; lattice verifier for published scientific and clinical source data (<code>0 deps</code> &middot; 19-tool read-only MCP).</p>
+            <p class="entry-desc zh">面向已发表科研与临床源数据的 50 位十进制闭区间算术与格点核验引擎（<code>0</code> 第三方依赖 &middot; 19 工具只读 MCP）。</p>
           </div>
           <div class="entry-proof">
             <a href="https://ziqi.github.io/truthlens-openaudit/">10,613 Observatory</a>
@@ -62,7 +71,8 @@
         <article class="entry">
           <div class="entry-main">
             <h3 class="entry-title"><a href="https://github.com/Ziqi/openaudit-local">OpenAudit-Local</a></h3>
-            <p class="entry-desc">Air-gapped CLI pairing <code>2 &times; 71 MB</code> Apple Silicon MLX LoRA slot extractors with <code>truthlens-openaudit</code> as the deterministic referee.</p>
+            <p class="entry-desc en">Air-gapped CLI pairing <code>2 &times; 71 MB</code> Apple Silicon MLX LoRA slot extractors with <code>truthlens-openaudit</code> as the deterministic referee.</p>
+            <p class="entry-desc zh">离线终端 CLI：以 <code>2 &times; 71 MB</code> Apple Silicon MLX LoRA 抽取结构化槽位，由 <code>truthlens-openaudit</code> 执行确定性数值核验。</p>
           </div>
           <div class="entry-proof">
             <span>PUBLIC-REPRO-30</span>
@@ -73,7 +83,8 @@
         <article class="entry">
           <div class="entry-main">
             <h3 class="entry-title"><a href="https://github.com/Ziqi/starshield-forensics">StarShield Forensics</a></h3>
-            <p class="entry-desc">Read-only offline DFIR engine &amp; 11-tool MCP: Velociraptor ZIP reconciliation, LevelDB tombstone carving, PDF <code>/ObjStm</code> diffs &amp; <code>RFC 3161</code> sealing.</p>
+            <p class="entry-desc en">Read-only offline DFIR engine &amp; 11-tool MCP: Velociraptor ZIP reconciliation, LevelDB tombstone carving, PDF <code>/ObjStm</code> diffs &amp; <code>RFC 3161</code> sealing.</p>
+            <p class="entry-desc zh">离线只读数字取证引擎与 11 工具 MCP：Velociraptor 采集包对账、LevelDB 墓碑记录恢复、PDF <code>/ObjStm</code> 差异检视与 <code>RFC 3161</code> 固证。</p>
           </div>
           <div class="entry-proof">
             <a href="https://ziqi.github.io/starshield/">Portal</a>
@@ -85,7 +96,8 @@
         <article class="entry">
           <div class="entry-main">
             <h3 class="entry-title"><a href="https://github.com/Ziqi/diffquorum">DiffQuorum</a></h3>
-            <p class="entry-desc">Hash-blinded diff review (<code>SHA-256</code>), physically isolated holdout vaults &amp; Rogan&ndash;Gladen statistical evaluator calibration (<code>0 deps</code>).</p>
+            <p class="entry-desc en">Hash-blinded diff review (<code>SHA-256</code>), physically isolated holdout vaults &amp; Rogan&ndash;Gladen statistical evaluator calibration (<code>0 deps</code>).</p>
+            <p class="entry-desc zh">零依赖哈希绑定盲审（<code>SHA-256</code>）、训考物理隔离金库校验与 Rogan&ndash;Gladen 统计评委偏差校准引擎。</p>
           </div>
           <div class="entry-proof">
             <a href="https://github.com/Ziqi/homebrew-tap">Homebrew</a>
@@ -96,7 +108,8 @@
         <article class="entry">
           <div class="entry-main">
             <h3 class="entry-title"><a href="https://github.com/Ziqi/starhub-kit">StarHub Kit</a></h3>
-            <p class="entry-desc">Declarative AI-sandbox &amp; mesh firewall compiler targeting <code>nftables</code>, <code>macOS pf</code>, <code>Tailscale ACL</code> &amp; <code>Sing-box</code> from one JSON topology.</p>
+            <p class="entry-desc en">Declarative AI-sandbox &amp; mesh firewall compiler targeting <code>nftables</code>, <code>macOS pf</code>, <code>Tailscale ACL</code> &amp; <code>Sing-box</code> from one JSON topology.</p>
+            <p class="entry-desc zh">声明式 AI 沙箱与多站点组网防火墙策略编译器：单份拓扑确定性编译输出 <code>nftables</code>、<code>macOS pf</code>、<code>Tailscale ACL</code> 与 <code>Sing-box</code>。</p>
           </div>
           <div class="entry-proof">
             <a href="https://github.com/Ziqi/homebrew-tap">Homebrew</a>
@@ -109,13 +122,14 @@
 
     <section class="row-section" aria-labelledby="sec-upstream">
       <div class="rail">
-        <h2 id="sec-upstream" class="sec-label">03 / Upstream</h2>
+        <h2 id="sec-upstream" class="sec-label"><span class="en">03 / Upstream</span><span class="zh">03 / 上游贡献</span></h2>
       </div>
       <div class="content list">
         <article class="entry">
           <div class="entry-main">
             <h3 class="entry-title"><a href="https://github.com/Velocidex/velociraptor">Velocidex / velociraptor</a> &amp; <a href="https://github.com/Velocidex/go-leveldb">go-leveldb</a></h3>
-            <p class="entry-desc">Pure-Go Chromium/Electron LevelDB state-recovery engine, native <code>leveldb()</code> VQL plugin, and live WAL refresh + <code>Chrome.LocalStorage</code>.</p>
+            <p class="entry-desc en">Pure-Go Chromium/Electron LevelDB state-recovery engine, native <code>leveldb()</code> VQL plugin, and live WAL refresh + <code>Chrome.LocalStorage</code>.</p>
+            <p class="entry-desc zh">纯 Go Chromium/Electron LevelDB 状态与墓碑恢复引擎、原生 <code>leveldb()</code> VQL 插件及实时 WAL 刷新与 <code>Chrome.LocalStorage</code> 采集规则。</p>
           </div>
           <div class="entry-proof">
             <a href="https://github.com/Velocidex/go-leveldb/pull/1">go-leveldb#1</a>
@@ -127,7 +141,8 @@
         <article class="entry">
           <div class="entry-main">
             <h3 class="entry-title"><a href="https://github.com/moov-io/ach">moov-io / ach</a></h3>
-            <p class="entry-desc">Guarded <code>nil</code>-<code>Addenda02</code> dereference panic in <code>BatchMTE.InvalidEntries</code> across NACHA financial clearing reader and validation paths.</p>
+            <p class="entry-desc en">Guarded <code>nil</code>-<code>Addenda02</code> dereference panic in <code>BatchMTE.InvalidEntries</code> across NACHA financial clearing reader and validation paths.</p>
+            <p class="entry-desc zh">修复美国 NACHA ACH 清算报文核心库 <code>BatchMTE.InvalidEntries</code> 在缺失 <code>Addenda02</code> 时的空指针解引用崩溃。</p>
           </div>
           <div class="entry-proof">
             <span>Go</span>
@@ -138,7 +153,8 @@
         <article class="entry">
           <div class="entry-main">
             <h3 class="entry-title"><a href="https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative">OWASP GenAI Security</a></h3>
-            <p class="entry-desc">Bilingual indirect prompt-injection benchmark test suite for financial document triage workflows.</p>
+            <p class="entry-desc en">Bilingual indirect prompt-injection benchmark test suite for financial document triage workflows.</p>
+            <p class="entry-desc zh">面向金融单证分诊工作流的中英双语间接提示词注入安全基准测试集。</p>
           </div>
           <div class="entry-proof">
             <a href="https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative/pull/119">#119</a>
@@ -149,13 +165,14 @@
 
     <section class="row-section" aria-labelledby="sec-research">
       <div class="rail">
-        <h2 id="sec-research" class="sec-label">04 / Research</h2>
+        <h2 id="sec-research" class="sec-label"><span class="en">04 / Research</span><span class="zh">04 / 论文与规范</span></h2>
       </div>
       <div class="content list">
         <article class="entry">
           <div class="entry-main">
             <h3 class="entry-title"><a href="https://doi.org/10.5281/zenodo.25324274">Local Extraction, Deterministic Verdicts</a></h3>
-            <p class="entry-desc">Pairing lightweight Apple Silicon MLX LoRA slot extractors with exact 50-digit interval arithmetic for offline scientific table verification.</p>
+            <p class="entry-desc en">Pairing lightweight Apple Silicon MLX LoRA slot extractors with exact 50-digit interval arithmetic for offline scientific table verification.</p>
+            <p class="entry-desc zh">结合轻量级 Apple Silicon MLX LoRA 结构化抽取与 50 位精确区间算术的离线科研表格核验架构。</p>
           </div>
           <div class="entry-proof">
             <span>Preprint</span>
@@ -166,7 +183,8 @@
         <article class="entry">
           <div class="entry-main">
             <h3 class="entry-title"><a href="https://doi.org/10.5281/zenodo.24943547">TruthLens OpenAudit Technical Note</a></h3>
-            <p class="entry-desc">Zero-dependency 50-digit closed-interval &amp; lattice verification across 10,613 public clinical and biomedical records.</p>
+            <p class="entry-desc en">Zero-dependency 50-digit closed-interval &amp; lattice verification across 10,613 public clinical and biomedical records.</p>
+            <p class="entry-desc zh">覆盖 10,613 条公开临床试验与生物医学记录的零依赖 50 位十进制闭区间与格点核验技术报告。</p>
           </div>
           <div class="entry-proof">
             <span>Zenodo</span>
@@ -177,7 +195,8 @@
         <article class="entry">
           <div class="entry-main">
             <h3 class="entry-title"><a href="https://doi.org/10.5281/zenodo.24145804">StarShield Forensics &amp; LevelDB State Carving</a></h3>
-            <p class="entry-desc">Read-only binary container inspection, WAL/SSTable tombstone recovery, and RFC 3161 evidentiary sealing archival artifacts.</p>
+            <p class="entry-desc en">Read-only binary container inspection, WAL/SSTable tombstone recovery, and RFC 3161 evidentiary sealing archival artifacts.</p>
+            <p class="entry-desc zh">只读二进制容器检视、LevelDB WAL/SSTable 墓碑状态恢复与 RFC 3161 密码学固证规范归档。</p>
           </div>
           <div class="entry-proof">
             <span>Zenodo</span>
@@ -189,11 +208,12 @@
 
     <footer class="colophon">
       <div class="rail">
-        <span class="sec-label">Baseline</span>
+        <span class="sec-label"><span class="en">Baseline</span><span class="zh">基线与认证</span></span>
       </div>
       <div class="colophon-body">
-        <span>6&times; Linux Foundation OpenSSF Best Practices Silver &middot; SLSA Build Level 3 &middot; PyPI PEP 740</span>
-        <span>3rd Place, Phantom Go &mdash; CAAI 2010 &middot; <a href="https://x.com/sinoziqi">@sinoziqi</a> &middot; <a href="https://bsky.app/profile/sinoziqi.bsky.social">Bluesky</a></span>
+        <span class="en">6&times; Linux Foundation OpenSSF Best Practices Silver &middot; SLSA Build Level 3 &middot; PyPI PEP 740</span>
+        <span class="zh">6&times; Linux 基金会 OpenSSF Silver 银牌认证 &middot; SLSA Build Level 3 &middot; PyPI PEP 740</span>
+        <span><span class="en">3rd Place, Phantom Go &mdash; CAAI 2010</span><span class="zh">2010 全国计算机博弈锦标赛幻影围棋季军（CAAI）</span> &middot; <a href="https://x.com/sinoziqi">@sinoziqi</a> &middot; <a href="https://bsky.app/profile/sinoziqi.bsky.social">Bluesky</a></span>
       </div>
     </footer>
   </main>

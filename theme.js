@@ -1,24 +1,48 @@
 (function () {
   var root = document.documentElement;
-  var btn = document.getElementById("theme-toggle");
-  var saved = null;
+  var themeBtn = document.getElementById("theme-toggle");
+  var langBtn = document.getElementById("lang-toggle");
+  var savedTheme = null;
+  var savedLang = null;
   try {
-    saved = localStorage.getItem("ziqi-theme");
+    savedTheme = localStorage.getItem("ziqi-theme");
+    savedLang = localStorage.getItem("ziqi-lang");
   } catch (e) {}
-  var initial = saved === "light" || saved === "dark" ? saved : "dark";
-  function apply(theme) {
-    root.setAttribute("data-theme", theme);
-    if (btn) {
-      btn.textContent = theme === "dark" ? "Light" : "Dark";
+
+  function applyTheme(t) {
+    root.setAttribute("data-theme", t);
+    if (themeBtn) {
+      themeBtn.textContent = t === "dark" ? "Light" : "Dark";
     }
   }
-  apply(initial);
-  if (btn) {
-    btn.addEventListener("click", function () {
+
+  function applyLang(l) {
+    root.setAttribute("data-lang", l);
+    root.setAttribute("lang", l === "zh" ? "zh-CN" : "en");
+    if (langBtn) {
+      langBtn.textContent = l === "en" ? "中文" : "EN";
+    }
+  }
+
+  applyTheme(savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark");
+  applyLang(savedLang === "zh" || savedLang === "en" ? savedLang : "en");
+
+  if (themeBtn) {
+    themeBtn.addEventListener("click", function () {
       var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      apply(next);
+      applyTheme(next);
       try {
         localStorage.setItem("ziqi-theme", next);
+      } catch (e) {}
+    });
+  }
+
+  if (langBtn) {
+    langBtn.addEventListener("click", function () {
+      var next = root.getAttribute("data-lang") === "en" ? "zh" : "en";
+      applyLang(next);
+      try {
+        localStorage.setItem("ziqi-lang", next);
       } catch (e) {}
     });
   }

@@ -21,6 +21,14 @@ html[data-theme="light"] {
   --accent: #1d4ed8;
 }
 
+html[data-lang="en"] .zh {
+  display: none !important;
+}
+
+html[data-lang="zh"] .en {
+  display: none !important;
+}
+
 * {
   box-sizing: border-box;
 }
